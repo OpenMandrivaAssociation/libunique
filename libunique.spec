@@ -16,6 +16,11 @@ Group: 		System/Libraries
 Source0: 	http://ftp.gnome.org/pub/GNOME/sources/libunique/%{url_ver}/%{name}-%{version}.tar.bz2
 Patch0:		unique-1.0.6-fix-str-fmt.patch
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	gtk-doc
 BuildRequires:	pkgconfig(dbus-glib-1)
 BuildRequires:	pkgconfig(gtk+-2.0)
